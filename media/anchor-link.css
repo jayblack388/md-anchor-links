@@ -1,0 +1,49 @@
+/* Markdown Anchor Links - Styles */
+
+/* Anchor link button - inline after header text */
+.mal-anchor-btn {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-left: 8px;
+  padding: 2px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--vscode-foreground);
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* Show button on header hover */
+h1:hover .mal-anchor-btn,
+h2:hover .mal-anchor-btn,
+h3:hover .mal-anchor-btn,
+h4:hover .mal-anchor-btn,
+h5:hover .mal-anchor-btn,
+h6:hover .mal-anchor-btn,
+.mal-anchor-btn:focus {
+  opacity: 0.6;
+}
+
+/* Button hover state */
+.mal-anchor-btn:hover {
+  opacity: 1 !important;
+  background-color: var(--vscode-toolbar-hoverBackground, rgba(90, 93, 94, 0.31));
+}
+
+/* Copied state */
+.mal-anchor-btn.mal-copied {
+  opacity: 1 !important;
+  color: var(--vscode-terminal-ansiGreen, #4caf50);
+}
+
+/* SVG icon styling */
+.mal-anchor-btn svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
