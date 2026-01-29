@@ -2,7 +2,7 @@
   "name": "md-anchor-links",
   "displayName": "Markdown Anchor Links",
   "description": "Copy anchor links from headers in Markdown preview - hover to reveal link icon",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "icon": "images/icon.png",
   "publisher": "jayblack388",
   "license": "MIT",
@@ -10,7 +10,9 @@
     "vscode": "^1.74.0",
     "node": ">=18.0.0"
   },
-  "categories": ["Markdown"],
+  "categories": [
+    "Markdown"
+  ],
   "keywords": [
     "markdown",
     "anchor",
@@ -24,8 +26,12 @@
     "url": "https://github.com/jayblack388/md-anchor-links"
   },
   "contributes": {
-    "markdown.previewStyles": ["./media/anchor-link.css"],
-    "markdown.previewScripts": ["./media/anchor-link.js"]
+    "markdown.previewStyles": [
+      "./media/anchor-link.css"
+    ],
+    "markdown.previewScripts": [
+      "./media/anchor-link.js"
+    ]
   },
   "scripts": {
     "commit": "cz",
